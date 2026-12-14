@@ -25,4 +25,4 @@ jobs:
         run: npx --yes prettier@3 --check "**/*.{md,json,yml,yaml}"
 
       - name: Validate GitHub Actions workflows
-        uses: reviewdog/action-actionlint@21b0d2b49e827194ccb5d015624c00b5a84c093b # v1
+        uses: reviewdog/action-actionlint@63472f129a96809089d4399247e62e489ab2d3ec # v1
